@@ -1,0 +1,67 @@
+:root {
+  /* โทนสีหลักของระบบ (ม่วง / ขาว / พื้นหลังอ่อน) */
+  --color-primary: #5d3bb1;
+  --color-primary-hover: #4f2f9f;
+  --color-primary-dark: #4b3684;
+  --color-primary-subtle: #8c68cd;
+  --color-primary-light: #f4effc;
+  --color-primary-badge: #eedefc;
+
+  /* สีพื้นหลังและตัวอักษร */
+  --bg-page: #fbf9fe;
+  --bg-white: #ffffff;
+  --bg-card-alt: #faf8fd;
+  --bg-input: #fcfbfe;
+  --bg-navbar: rgba(255, 255, 255, 0.85);
+
+  --text-main: #1f1b2d;
+  --text-heading: #1a1626;
+  --text-desc: #797687;
+  --text-muted: #8c879d;
+  --text-light: #9d98ad;
+  --text-white: #ffffff;
+
+  /* เส้นขอบและสถานะ */
+  --border-light: #ede9f6;
+  --border-subtle: #ebe6f5;
+  --border-row: #f6f3fb;
+  --border-control: #ded9ec;
+
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #dc2626;
+  --color-danger-light: #fee2e2;
+  --color-info-bg: #eff6ff;
+  --color-info-text: #2563eb;
+  --color-warn-bg: #fef3c7;
+  --color-warn-text: #d97706;
+  --color-gray-bg: #f3f4f6;
+  --color-gray-text: #4b5563;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  outline: none;
+  transition: all 0.2s ease;
+}
